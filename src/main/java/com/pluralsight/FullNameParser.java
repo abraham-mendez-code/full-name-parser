@@ -34,7 +34,7 @@ public class FullNameParser {
 
                     validated = true;
                     System.out.println("First name: " + parsedName[0]);
-                    System.out.println("Middle name: " + parsedName[1]);
+                    System.out.println("Middle name: " + parsedName[1].toUpperCase().charAt(0) + ". ");
                     System.out.println("Last name: " + parsedName[2]);
 
                 } else if (parsedName.length == 2) {
